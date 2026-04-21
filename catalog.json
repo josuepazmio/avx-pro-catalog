@@ -1,0 +1,32 @@
+{
+  "brand": {
+    "name": "AVX Pro Chile",
+    "tagline": "Centro nativo de instalacion y actualizaciones",
+    "logo": null,
+    "supportEmail": "soporte@avxprochile.cl"
+  },
+  "source": {
+    "remoteCatalogURL": "https://raw.githubusercontent.com/josuepazmio/avx-pro-catalog/main/catalog.json"
+  },
+  "plugins": [
+    {
+      "id": "avx-rf-pro-link",
+      "name": "AVX RF Pro Link",
+      "version": "0.1.0",
+      "status": "Disponible",
+      "description": "Procesador de voz con supervision RF, filtros low pass y hi pass, distorsion armonica, compresion de una perilla con mix, EQ sustractiva, control de aire y gate/expansor.",
+      "formats": ["VST3", "AU"],
+      "installer": "https://github.com/josuepazmio/avx-pro-catalog/releases/download/avx-rf-pro-link-0.1.0/AVX-RF-Pro-Link-macOS-Installer.pkg",
+      "category": "Voice Processor",
+      "featured": true,
+      "subtitle": "Canal de voz con supervision RF y tono moderno",
+      "minimumOS": "macOS 13.0",
+      "homepage": "https://github.com/josuepazmio/avx-pro-catalog",
+      "releaseNotes": [
+        "Nueva interfaz del plugin con jerarquia visual mas clara",
+        "Modulo harmonics y comp mix disponibles",
+        "Paquete VST3 y AU listo para instalacion"
+      ]
+    }
+  ]
+}
